@@ -1,0 +1,25 @@
+# MediaMTX-Konfiguration fuer die Sky Bird CAM
+# Der Videostrom wird erst gestartet, wenn ein Client (VLC, Home Assistant, ...)
+# die URL rtsp://<PC-IP>:8554/birdcam oeffnet - das schont den Kamera-Akku.
+
+logLevel: info
+rtspAddress: :8554
+
+# Browser-Wiedergabe optional: Zeilen unten einkommentieren.
+# hlsAddress: :8888
+# webrtcAddress: :8889
+
+paths:
+  birdcam:
+    # Beim Zuschauen wird feed.bat gestartet; es speist den Strom ein.
+    runOnDemand: cmd /C feed.bat
+    runOnDemandRestart: yes
+    runOnDemandStartTimeout: 20s
+    runOnDemandCloseAfter: 10s
+
+  # Zusaetzlicher kleiner Substream (geringere Aufloesung) unter /birdcam-sub:
+  birdcam-sub:
+    runOnDemand: cmd /C feed-sub.bat
+    runOnDemandRestart: yes
+    runOnDemandStartTimeout: 20s
+    runOnDemandCloseAfter: 10s
