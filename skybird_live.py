@@ -6,6 +6,8 @@ Sky Bird CAM - lokaler Live-Client  (VStarcam / PPPP, CS2-Variante)
 Direkter Zugriff im Heimnetz ohne Cloud. Video H.264 (2304x1296@15),
 optional Ton G.711 A-law 8 kHz mono.
 
+Version 1.0 - U.Wilhelm 18.12.2026
+
 Modi:
   python skybird_live.py --out stream.h264            # Video in Datei
   python skybird_live.py --out stream.h264 --audio     # + Ton -> stream.alaw
