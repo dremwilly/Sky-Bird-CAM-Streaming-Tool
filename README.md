@@ -18,7 +18,7 @@ Kamera ──PPPP/UDP──> skybird_live.py ──H.264──> ffmpeg ──RTS
 3. **MediaMTX** – https://github.com/bluenviron/mediamtx/releases
    Datei `mediamtx_v1.22.1_windows_amd64.zip` herunterladen, `mediamtx.exe`
    in den Ordner der Projektdateien entpacken. (oder woanders lokal speichern und Pfad setzten)
-4. **Vorher** Punkt 6 beachten um sich die Daten der eignen Kamera aus den Netzwerkprotokollen zu holen.   
+4. **Vorher** Punkt 6 beachten um sich die Daten der eigenen Kamera aus den Netzwerkprotokollen zu holen.   
 
 Prüfen, dass alles gefunden wird:
 ```
