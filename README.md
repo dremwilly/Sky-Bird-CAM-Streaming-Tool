@@ -105,9 +105,9 @@ der Kamera spricht:
    Relay-Server im Internet, und der Verkehr passiert den Internet Router (z.B. FritzBox).
 2. Auf dem Router dann die Aufzeichnung starten. Bei FritzBoxen ist das z.B. unter `http://fritz.box/#/cap`
    bzw. 192.168.xxx.xxx/#/cap zu finden. Bitte die Aufzeichnung auf der **Internet-Schnittstelle** starten. 
-   Falls der eigne Router solche Aufzeichnungen nicht Unterstützt, WireShark installieren, und entsprechen einrichten.
+   Falls der eigene Router solche Aufzeichnungen nicht unterstützt, WireShark installieren, und entsprechen einrichten. Die benötigten Daten werden als Klartext übertragen.
 4. In der App das Livebild der Kamera öffnen, ca. 15 s laufen lassen, stoppen.
-5. Die Mitschnittdatei (`.eth`) in den Projektordner legen.
+5. Die Mitschnittdatei sichern.
 
 Im Mitschnitt stehen die Werte im Klartext (die PPPP-Verschleierung ist nur ein einfaches XOR, siehe `PROTOKOLL.md`). 
 
@@ -117,9 +117,8 @@ Gesucht werden:
 - `userId=<wert>` → **USERID**
 - der P2P-Name der Kamera, z. B. `VSTH-314369-FUTUV` → **DEVICE_ID**
 
-> **Tipp:** Diese Analyse kann jede KI durchführen.
-> Es genügt ein Mitschnitt; dann mit einem Editor / Viewer suchen
-> oder fragt eine KI nach Token, UserId und UID und tragt die Daten ein.
+> **Tipp:** Diese Analyse kann jeder einfach selber durchführen.
+> Es genügt ein Mitschnitt; dann mit einem Editor / Viewer suchen nach Token, UserId und UID
 
 Die ermittelten Werte oben im Konfigurationsblock eintragen – fertig. Für eine
 zweite Kamera eine Kopie des Ordners mit eigenem Konfigurationsblock anlegen
