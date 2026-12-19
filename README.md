@@ -96,16 +96,17 @@ USERID    = "..."
 DEVICE_ID = "VSTH-...-..."   # P2P-UID; "" = erste antwortende Kamera
 ```
 
-`CAM_IP` steht in der Geräteliste der FritzBox. `USER`/`PASSWORD` sind ab Werk
+`CAM_IP` steht in der Geräteliste des Routers. `USER`/`PASSWORD` sind ab Werk
 `admin`/`888888`. `TOKEN`, `USERID` und `DEVICE_ID` sind gerätespezifisch und
-lassen sich aus einem kurzen Netzwerk-Mitschnitt ablesen, während die App mit
+lassen sich aus einem kurzen Netzwerkmitschnitt ablesen, während die App mit
 der Kamera spricht:
 
 1. Am mobile Gerät (iOS/Android) kurz **WLAN aus / Mobilfunk an** – so läuft die App über den
    Relay-Server im Internet, und der Verkehr passiert den Internet Router (z.B. FritzBox).
-2. Auf dem Router dann die Aufzeichnung starten. Bei FritzBoxen ist das z.B. unter `http://fritz.box/#/cap`
+2. Auf dem Router dann die Aufzeichnung starten. Bei Fritz Boxen ist das z.B. unter `http://fritz.box/#/cap`
    bzw. 192.168.xxx.xxx/#/cap zu finden. Bitte die Aufzeichnung auf der **Internet-Schnittstelle** starten. 
    Falls der eigene Router solche Aufzeichnungen nicht unterstützt, WireShark installieren, und entsprechen einrichten. Die benötigten Daten werden als Klartext übertragen.
+   Am besten den Datenstrom über die IP Adressen filtern.
 4. In der App das Livebild der Kamera öffnen, ca. 15 s laufen lassen, stoppen.
 5. Die Mitschnittdatei sichern.
 
@@ -117,8 +118,8 @@ Gesucht werden:
 - `userId=<wert>` → **USERID**
 - der P2P-Name der Kamera, z. B. `VSTH-314369-FUTUV` → **DEVICE_ID**
 
-> **Tipp:** Diese Analyse kann jeder einfach selber durchführen.
-> Es genügt ein Mitschnitt; dann mit einem Editor / Viewer suchen nach Token, UserId und UID
+> **Tipp:** Diese Analyse kann jeder, einmalig, einfach selber durchführen.
+> Es genügt ein Mitschnitt. Dann mit einem Editor / Viewer suchen nach Token, UserId und UID.
 
 Die ermittelten Werte oben im Konfigurationsblock eintragen – fertig. Für eine
 zweite Kamera eine Kopie des Ordners mit eigenem Konfigurationsblock anlegen
