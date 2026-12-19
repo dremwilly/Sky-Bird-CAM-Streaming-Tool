@@ -82,8 +82,10 @@ Weitere klassische VStarcam-CGIs funktionieren ebenfalls, z. B.
 `camera_control.cgi` (Bild spiegeln, IR), `snapshot.cgi`.
 
 ## Dateien in diesem Ordner
+- `README.md`          – Einrichtung
+- `PROTOKOLL.md`       – Diese Datei - Protokollbeschreibung und Info´s
 - `pppp.py`            – Obfuskations-Tabelle + enc/dec
 - `skybird_live.py`    – vollständiger Client (Datei / stdout / ffplay / Befehl)
-- `mediamtx.yml`, `feed*.bat`, `start_gateway.bat` – RTSP-Gateway
+- `mediamtx.yml`, `feed-sub.bat`,  `feed.bat`, `start_gateway.bat` – RTSP-Gateway
 - `record.bat`         – reine Aufnahme
-- `ANLEITUNG.md`       – Einrichtung
+
