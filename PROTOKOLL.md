@@ -2,6 +2,9 @@
 
 Kamera der Firma Sky Phoenix Technology, App „Sky Bird CAM“.
 Technisch eine **VStarcam-Kamera mit PPPP-P2P-Protokoll (CS2 Network)**.
+Wer mehr Details bzw. auch einen Wireshark LUA Dissector verwenden will, empfehle ich die sehr detaillierte [Beschreibung des Protokolls](https://github.com/magicus/pppp-dissector/blob/main/PPPP.md)
+
+Diese wurde auch als Grundlage für die Abläufe verwendet. Vielen Dank dafür an [magicus](https://github.com/magicus)
 
 ## Identität (Bsp.)
 - P2P-UID (lokal):      `VSTH-124189-FUKUV`  (Präfix **VSTH** → VStarcam)
